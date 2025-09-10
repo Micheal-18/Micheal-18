@@ -55,7 +55,6 @@
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Micheal-18&show_icons=true&hide_title=true&theme=radical" alt="GitHub Stats" />
   <br>
-  <img src="https://github-readme-streak-stats.demolab.com?user=Micheal-18&theme=radical" alt="GitHub Streak" />
 </p>
 
 ---
