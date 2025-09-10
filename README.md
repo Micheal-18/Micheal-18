@@ -16,7 +16,7 @@
 - [chatsystem](https://github.com/Micheal-18/chatsystem): Real-time chat app for seamless conversations.
 - [Eshop](https://github.com/Micheal-18/Eshop): Modern e-commerce platform.
 - [Login](https://github.com/Micheal-18/Login): Secure authentication solutions.
-- [Real_michael](https://github.com/Micheal-18/Real_michael): Personal experiments and projects.
+- [Real_michael](https://github.com/Micheal-18/Real_michael): Personal portfolio and projects.
 
 ---
 
@@ -45,6 +45,9 @@
   &nbsp;
   <a href="https://www.linkedin.com/in/eleke-michael">
     <img src="https://img.shields.io/badge/LinkedIn-eleke--michael-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="https://real-michael.vercel.app/">
+    <img src="https://img.shields.io/badge/vercel-real--michael-yellow?style=for-the-badge&logo=vercel" alt="portfolio">
   </a>
 </p>
 
