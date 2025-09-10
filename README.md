@@ -1,7 +1,7 @@
-<!-- Profile README for Micheal Eleke -->
+<!-- Profile README for Michael Eleke -->
 
 <h1 align="center">
-  Hi there, I'm Micheal 👋
+  Hi there, I'm Michael 👋
 </h1>
 
 <p align="center">
